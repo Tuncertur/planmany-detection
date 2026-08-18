@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planmany — Veri Silme Talimatları / Data Deletion Instructions</title>
+<style>
+  body{ font-family:-apple-system,Segoe UI,Roboto,Inter,system-ui,sans-serif; max-width:720px; margin:0 auto; padding:32px 20px 80px; line-height:1.65; color:#1a1a1a; }
+  h1{ font-size:24px; margin-bottom:4px; }
+  h2{ font-size:17px; margin-top:28px; border-bottom:2px solid #6C7CF7; padding-bottom:6px; }
+  .updated{ color:#666; font-size:13px; margin-bottom:24px; }
+  .lang-note{ background:#F5F7FF; border:1px solid #DCE3F7; border-radius:10px; padding:12px 16px; font-size:13px; margin-bottom:28px; }
+  ol{ padding-left:20px; }
+  li{ margin-bottom:8px; }
+  table{ width:100%; border-collapse:collapse; margin:12px 0; font-size:14px; }
+  th,td{ text-align:left; padding:8px 10px; border-bottom:1px solid #eee; vertical-align:top; }
+  th{ color:#555; font-weight:600; }
+  a{ color:#2F6BFF; }
+</style>
+</head>
+<body>
+
+<h1>Planmany — Veri Silme Talimatları</h1>
+<div class="updated">Son güncelleme: 18 Ağustos 2026</div>
+<div class="lang-note">This page is bilingual. Scroll down for the English version — <a href="#en">jump to English</a>.</div>
+
+<p>Bu sayfa, <b>Planmany</b> mobil ve web uygulaması geliştiricisi tarafından
+sağlanmaktadır ve kullanıcıların verilerinin silinmesini nasıl talep
+edebileceğini açıklar.</p>
+
+<h2>1. Kendi cihazınızdaki verileri silme (anında, hiçbir talep gerekmez)</h2>
+<p>Planmany'nin hesap/kayıt sistemi yoktur; tüm finansal verileriniz
+(işlemler, kategoriler, bütçe limitleri, aile üyesi bilgileri, şirket
+belgeleri) yalnızca kendi cihazınızın yerel deposunda tutulur. Bu verileri
+silmek için:</p>
+<ol>
+  <li>Uygulamayı açın → <b>Profil</b> sekmesine gidin → <b>"Çıkış yap"</b>
+      seçeneğine dokunun. Bu işlem, cihazınızdaki tüm yerel verileri anında
+      temizler.</li>
+  <li>Alternatif olarak, uygulamayı cihazınızdan kaldırmanız (silmeniz) da
+      aynı sonucu verir; uygulamaya ait tüm yerel veriler cihazla birlikte
+      silinir.</li>
+</ol>
+
+<h2>2. Aile paylaşımı yoluyla paylaşılan verilerin silinmesi</h2>
+<p>Aile Yönetimi özelliğini kullanıp bir işlemi aile üyeleriyle
+paylaştıysanız, bu paylaşılan kayıtların silinmesini talep etmek için bizimle
+e-posta yoluyla iletişime geçebilirsiniz:</p>
+<p><a href="mailto:turhantuncer9@gmail.com">turhantuncer9@gmail.com</a></p>
+<p>Talebinizde uygulama adını (<b>Planmany</b>), kullandığınız platformu
+(Android/iOS/Web) ve silinmesini istediğiniz paylaşılan kaydın kısa
+açıklamasını belirtmeniz yeterlidir.</p>
+
+<h2>3. Silinen / saklanan veri türleri ve süreler</h2>
+<table>
+<tr><th>Veri türü</th><th>Nerede saklanır</th><th>Silme yöntemi</th><th>Ek saklama süresi</th></tr>
+<tr><td>İşlemler, kategoriler, bütçe limitleri</td><td>Yalnızca kendi cihazınız</td><td>Uygulama içi "Çıkış yap" veya uygulamayı kaldırma</td><td>Yok — sunucu tarafında hiç saklanmaz</td></tr>
+<tr><td>Aile üyesi adı/e-postası ve paylaşılan kayıtlar</td><td>Kendi cihazınız (yerel)</td><td>Uygulama içi "Çıkış yap" veya yukarıdaki e-posta ile talep</td><td>Yok — sunucu tarafında hiç saklanmaz</td></tr>
+<tr><td>Fiş/fatura görselleri (AI analiz için, yalnızca kendi API anahtarınızı girdiyseniz)</td><td>Anthropic'e (üçüncü taraf) doğrudan cihazınızdan gönderilir</td><td>Bu veri bizim tarafımızdan saklanmaz; Anthropic'in kendi veri saklama politikası geçerlidir</td><td>Bize ait değil — <a href="https://privacy.anthropic.com" target="_blank">Anthropic Gizlilik Politikası</a>'na bakın</td></tr>
+<tr><td>Geri bildirim formu mesajları</td><td>Formspree üzerinden e-posta olarak iletilir</td><td>Yukarıdaki e-posta ile silme talebi gönderebilirsiniz</td><td>Talep üzerine silinir</td></tr>
+</table>
+
+<h2>4. Bize ulaşın</h2>
+<p>Herhangi bir veri silme talebi veya sorunuz için:
+<a href="mailto:turhantuncer9@gmail.com">turhantuncer9@gmail.com</a></p>
+
+<hr style="margin:48px 0; border:none; border-top:1px solid #eee;">
+
+<h1 id="en">Planmany — Data Deletion Instructions (English)</h1>
+<div class="updated">Last updated: August 18, 2026</div>
+
+<p>This page is provided by the developer of the <b>Planmany</b> mobile and
+web app and explains how users can request deletion of their data.</p>
+
+<h2>1. Deleting data on your own device (instant, no request needed)</h2>
+<p>Planmany has no account/registration system; all your financial data
+(transactions, categories, budget limits, family member info, company
+documents) is stored only in your device's local storage. To delete it:</p>
+<ol>
+  <li>Open the app → go to the <b>Profile</b> tab → tap <b>"Log out"</b>.
+      This instantly clears all local data on your device.</li>
+  <li>Alternatively, uninstalling the app has the same effect — all local
+      app data is removed along with the app.</li>
+</ol>
+
+<h2>2. Deleting data shared via family sharing</h2>
+<p>If you used the Family Management feature to share a transaction with
+family members, you can request deletion of those shared records by
+emailing us at:</p>
+<p><a href="mailto:turhantuncer9@gmail.com">turhantuncer9@gmail.com</a></p>
+<p>Please include the app name (<b>Planmany</b>), the platform you use
+(Android/iOS/Web), and a short description of the shared record you'd like
+removed.</p>
+
+<h2>3. Data types, storage, deletion method, and retention</h2>
+<table>
+<tr><th>Data type</th><th>Where it's stored</th><th>Deletion method</th><th>Additional retention</th></tr>
+<tr><td>Transactions, categories, budget limits</td><td>Your device only</td><td>In-app "Log out" or uninstalling the app</td><td>None — never stored server-side</td></tr>
+<tr><td>Family member name/email and shared records</td><td>Your device (local)</td><td>In-app "Log out" or email request above</td><td>None — never stored server-side</td></tr>
+<tr><td>Receipt/invoice images (for AI analysis, only if you entered your own API key)</td><td>Sent directly from your device to Anthropic (third party)</td><td>Not stored by us; subject to Anthropic's own retention policy</td><td>Not ours to control — see <a href="https://privacy.anthropic.com" target="_blank">Anthropic Privacy Policy</a></td></tr>
+<tr><td>Feedback form messages</td><td>Delivered via Formspree as email</td><td>Request deletion via the email above</td><td>Deleted upon request</td></tr>
+</table>
+
+<h2>4. Contact us</h2>
+<p>For any data deletion request or question:
+<a href="mailto:turhantuncer9@gmail.com">turhantuncer9@gmail.com</a></p>
+
+</body>
+</html>
